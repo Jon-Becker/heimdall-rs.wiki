@@ -1,5 +1,3 @@
-# Contributors
-
 Thank you to all the contributors who helped build heimdall-rs ❤️.
 
 | Name                                | Contact                                                                                          |
