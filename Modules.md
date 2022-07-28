@@ -15,11 +15,11 @@ The `-v` option can be used to increase the verbosity of heimdall-rs. This can b
 
 | Option   | Level |
 | -------- | ----- |
-| `-v`     | Warn  |
-| `-vv`    | Info  |
-| `-vvv`   | Debug |
-| `-vvvv`  | Trace |
-| `-vvvvv` | Full  |
+| `-v`     | Info  |
+| `-vv`    | Debug |
+| `-vvv`   | Trace |
+| `-vvvv`  | Full  |
+
 
 ### RPC URL
 The `-r` option can be used to specify the RPC URL to use when connecting to an RPC node. This RPC URL can theoretically be used on any EVM compatible chain, as long as the data it is fetching is from the same chain.
