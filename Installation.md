@@ -27,7 +27,7 @@ There are various options available to `bifrost`, which allow you to control the
 | Option            | Description                                        |
 | ----------------- | -------------------------------------------------- |
 | `-h`, `--help`    | Prints help information                            |
-| `-v`, `--version` | Select a specific version of `heimdall` to install |
+| `-v <VERSION>`, `--version <VERSION>` | Select a specific version of `heimdall` to install |
 | `-l`, `--list`    | Lists all available versions of `heimdall`         |
 
 - ### Help
