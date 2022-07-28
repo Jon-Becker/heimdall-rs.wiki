@@ -33,7 +33,7 @@ The `-o` option can be used to specify the output file or directory to use when 
 
 ## Modules
 
-### Config Module
+### Config
 This module allows you to display and edit the current configuration of heimdall-rs.
 
 To view the current configuration of heimdall-rs, run `heimdall config`.
