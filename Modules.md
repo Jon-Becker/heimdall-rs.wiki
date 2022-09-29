@@ -66,3 +66,19 @@ $ heimdall decode <TARGET> [OPTIONS]
 | ----------------- | ------------------------------------------------------------------ |
 | `TARGET`          | The target to decode, either a transaction hash or string of bytes |
 | `-d`, `--default` | When prompted, always select the default value                     |
+
+
+### Decompile (beta)
+This module converts raw contract bytecode into solidity code and it's corresponding ABI.
+
+Usage:
+```bash
+$ heimdall decompile <TARGET> [OPTIONS]
+```
+
+#### Options
+| Option             | Description                                                        |
+| ------------------ | ------------------------------------------------------------------ |
+| `TARGET`           | The target to decode, either a transaction hash or string of bytes |
+| `-d`, `--default`  | When prompted, always select the default value                     |
+| `--skip-resolving` | Whether to skip resolving function selectors                       |
