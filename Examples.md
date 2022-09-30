@@ -2,6 +2,15 @@ This page shows you what is possible with some of the tools heimdall-rs offers.
 
 # Modules
 
+## Decompile
+
+## Generating Contract ABI
+The decompile module allows you to generate the contract ABI for events, functions, and errors it discovers.
+```bash
+heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv
+```
+![image](https://user-images.githubusercontent.com/64037729/193167090-c724e0e9-fbe2-44dc-851a-5557e99cb288.png)
+
 ## Decode
 
 ### Decoding a Token Transfer
