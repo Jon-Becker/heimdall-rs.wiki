@@ -5,7 +5,7 @@ This page shows you what is possible with some of the tools heimdall-rs offers.
 ## Decompile
 
 ## Generating Contract ABI
-The decompile module allows you to generate the contract ABI for events, functions, and errors it discovers.
+The decompile module allows you to generate the contract ABI for events, functions, and errors it discovers. Eventually, this module will support generating solidity from bytecode.
 ```bash
 heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv
 ```
