@@ -29,6 +29,10 @@ There are various options available to `bifrost`, which allow you to control the
 | `-h`, `--help`    | Prints help information                            |
 | `-v <VERSION>`, `--version <VERSION>` | Select a specific version of `heimdall` to install |
 | `-l`, `--list`    | Lists all available versions of `heimdall`         |
+| `-B`, `--binary`  | Install a precompiled binary instead of building from source |
+| `-u`, `--update`  | Update bifrost to the latest version |
+| `-b`, `--bench`   | Compile and run benchmarks |
+| `-t`, `--test`    | Compile and run tests |
 
 - ### Help
   This modules simply prints the help menu for `bifrost`. All options are available from the command line, and can be used either in their short or long form.
