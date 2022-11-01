@@ -65,3 +65,24 @@ There are various options available to `bifrost`, which allow you to control the
     ```
   
   The `Tag` column is the actual version name that can be used to install the version. The `Version` column is the hash of the commit that was used to create the tag. Both `refs/tags/0.1.0` and `0.1.0` are valid versions when using the `-v` option.
+
+- ### Update
+  This command will update the bifrost binary to the latest version.
+
+  Usage: 
+    ```bash
+    $ bifrost -u
+
+    bifrost: removing old binaries...
+    ...
+    ```
+- ### Binary
+  This command will install a the latest version heimdall-rs, from it's precompiled binary.
+
+  Usage: 
+    ```bash
+    $ bifrost -B
+
+    bifrost: Installing version 0.1.7.
+    ...
+    ```
