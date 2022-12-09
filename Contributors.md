@@ -5,3 +5,4 @@ If you want to become a contributor, check out the [contributing guidelines](./c
 | Name            | Contact                                                                           |
 | --------------- | --------------------------------------------------------------------------------- |
 | Jonathan Becker | [@BeckerrJon](https://twitter.com/@BeckerrJon), jonathan@jbecker.dev, jbecker.eth |
+|  Danyal Prout   | |
