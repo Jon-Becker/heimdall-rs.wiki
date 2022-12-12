@@ -11,6 +11,14 @@ heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv
 ```
 ![image](https://user-images.githubusercontent.com/64037729/193167090-c724e0e9-fbe2-44dc-851a-5557e99cb288.png)
 
+## Generating Contract Solidity
+The decompile module also allows you to generate a rough view of the solidity code that the contract was compiled with. As this is not a straightforward problem, some of the solidity might not make sense.
+
+```bash
+heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv -d --include-sol --skip-resolving
+```
+![image](https://user-images.githubusercontent.com/64037729/207104237-02607e33-376c-40d1-a701-15cf95629d14.png)
+
 ## Decode
 
 ### Decoding a Token Transfer
