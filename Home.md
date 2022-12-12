@@ -7,26 +7,26 @@ This wiki is your guide on using, contributing to, or reporting issues with heim
 
 ## Sections
 
-### [Installation](./installation)
+### [Installation](./wiki/installation)
 
   Walks you through getting started with heimdall-rs and installing it on your machine.
 
-### [Modules](./modules)
+### [Modules](./wiki/modules)
 
   This section contains documentation for specific heimdall-rs modules, such as `decode` and `disassemble`.
 
-### [Examples](./examples)
+### [Examples](./wiki/examples)
 
   This section contains examples for heimdall-rs modules.
 
-### [Troubleshooting](./troubleshooting)
+### [Troubleshooting](./wiki/troubleshooting)
 
   This section tries to help you troubleshoot common issues with heimdall-rs.
 
-### [Configuration](./configuration)
+### [Configuration](./wiki/configuration)
 
   This section contains documentation on configuring heimdall-rs, including toolkit config as well as CI.
 
-### [Contributors](./contributors)
+### [Contributors](./wiki/contributors)
 
   A list of all heimdall-rs contributors ❤️.
