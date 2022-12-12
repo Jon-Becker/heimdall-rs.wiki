@@ -48,6 +48,16 @@ There are various options available to `bifrost`, which allow you to control the
     ...
     ```
 
+  #### Beta Versions
+  While they aren't listed in -l, you may install beta versions and branches of heimdall-rs as well. For example, to install the beta for the decompile module, you can use:
+  
+  ```bash
+  $ bifrost -v feat/decompile
+
+  bifrost: Installing version feat/decompile.
+  ...
+  ```
+
 - ### List
   This command will list all available versions of heimdall-rs, which can then be installed using the `-v` option.
   
