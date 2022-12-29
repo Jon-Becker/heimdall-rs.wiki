@@ -1,0 +1,43 @@
+This page outlines the general documentation for all modules in the heimdall-rs toolkit.
+
+## Libraries
+
+### Decompile
+This module converts raw contract bytecode into solidity code and it's corresponding ABI.
+
+Usage:
+```rust
+use crate::heimdall::decompile::DecompileBuilder;
+const SOURCE: &'static str = "7312/* snip */04ad";
+
+DecompileBuilder::new(SOURCE).decompile();
+```
+
+#### Options
+The same options apply to the library as methods:
+
+| Method                  | Description                                                         |
+| ----------------------- | ------------------------------------------------------------------- |
+| `.default(bool)`        | When prompted, always select the default value                      |
+| `.output(String)`       | The output directory for decompiled files                           |
+| `.rpc(String)`          | The RPC provider to use when connecting to an RPC node              |
+| `.skip_resolving(bool)` | Whether to skip resolving function selectors                        |
+| `.include_sol(bool)`    | Whether to include decompiled solidity code in the output           |
+| `.verbosity(u8)`        | The higher the number, the more verbose the output.                 |
+
+#### Example:
+An example using all available options:
+
+```rust
+use crate::heimdall::decompile::DecompileBuilder;
+const SOURCE: &'static str = "7312/* snip */04ad";
+
+DecompileBuilder::new(SOURCE)
+    .default(false)
+    .include_sol(false)
+    .output("my_contract_dir")
+    .rpc("https://127.0.0.1:8545")
+    .skip_resolving(true)
+    .verbosity(5)
+    .decompile();
+```
