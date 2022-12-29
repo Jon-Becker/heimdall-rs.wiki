@@ -15,6 +15,10 @@ This wiki is your guide on using, contributing to, or reporting issues with heim
 
   This section contains documentation for specific heimdall-rs modules, such as `decode` and `disassemble`.
 
+### [Libraries](./wiki/libraries)
+
+  This section contains documentation for specific heimdall-rs libraries, such as using `decompile` in your own project.
+
 ### [Examples](./wiki/examples)
 
   This section contains examples for heimdall-rs modules.
