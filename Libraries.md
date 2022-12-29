@@ -8,9 +8,9 @@ This module converts raw contract bytecode into solidity code and it's correspon
 Usage:
 ```rust
 use crate::heimdall::decompile::DecompileBuilder;
-const SOURCE: &'static str = "7312/* snip */04ad";
+const BYTECODE: &'static str = "7312/* snip */04ad";
 
-DecompileBuilder::new(SOURCE).decompile();
+DecompileBuilder::new(BYTECODE).decompile();
 ```
 
 #### Options
@@ -30,9 +30,9 @@ An example using all available options:
 
 ```rust
 use crate::heimdall::decompile::DecompileBuilder;
-const SOURCE: &'static str = "7312/* snip */04ad";
+const BYTECODE: &'static str = "7312/* snip */04ad";
 
-DecompileBuilder::new(SOURCE)
+DecompileBuilder::new(BYTECODE)
     .default(false)
     .include_sol(false)
     .output("my_contract_dir")
