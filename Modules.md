@@ -91,7 +91,7 @@ This module generates a visual control flow graph for EVM bytecode.
 
 Usage:
 ```bash
-$ heimdall decompile <TARGET> [OPTIONS]
+$ heimdall cfg <TARGET> [OPTIONS]
 ```
 
 #### Options
