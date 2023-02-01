@@ -68,7 +68,7 @@ $ heimdall decode <TARGET> [OPTIONS]
 | `-d`, `--default` | When prompted, always select the default value                     |
 
 
-### Decompile (beta)
+### Decompile
 This module converts raw contract bytecode into solidity code and it's corresponding ABI.
 
 Usage:
@@ -83,3 +83,19 @@ $ heimdall decompile <TARGET> [OPTIONS]
 | `-d`, `--default`  | When prompted, always select the default value                     |
 | `--skip-resolving` | Whether to skip resolving function selectors                       |
 | `--include-sol`    | Whether to include decompiled solidity code in the output          |
+
+
+
+### CFG
+This module generates a visual control flow graph for EVM bytecode.
+
+Usage:
+```bash
+$ heimdall decompile <TARGET> [OPTIONS]
+```
+
+#### Options
+| Option             | Description                                                                 |
+| ------------------ | --------------------------------------------------------------------------- |
+| `TARGET`           | The target to decode, either a transaction hash or string of bytes          |
+| `-f`, `--format`   | An optional format to convert the output to. Must be supported by graphviz. |
