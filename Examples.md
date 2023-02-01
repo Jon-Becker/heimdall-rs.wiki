@@ -4,33 +4,46 @@ This page shows you what is possible with some of the tools heimdall-rs offers.
 
 ## Decompile
 
-## Generating Contract ABI
+<details>
+    <summary><b>Generating Contract ABI</b></summary>
+
 The decompile module allows you to generate the contract ABI for events, functions, and errors it discovers. Eventually, this module will support generating solidity from bytecode.
+
 ```bash
 heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv
 ```
 ![image](https://user-images.githubusercontent.com/64037729/193167090-c724e0e9-fbe2-44dc-851a-5557e99cb288.png)
+</details>
+<details>
+    <summary><b>Generating Contract Solidity</b></summary>
 
-## Generating Contract Solidity
 The decompile module also allows you to generate a rough view of the solidity code that the contract was compiled with. As this is not a straightforward problem, some of the solidity might not make sense.
 
 ```bash
 heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv -d --include-sol --skip-resolving
 ```
 ![image](https://user-images.githubusercontent.com/64037729/207104237-02607e33-376c-40d1-a701-15cf95629d14.png)
+</details>
 
 ## Decode
 
-### Decoding a Token Transfer
+### Decoding a Seaport Transaction
+
+
+<details>
+    <summary><b>Decoding a Token Transfer</b></summary>
 
 The decode module allows you to decode transactions without the need for an ABI. Let's use it to decode a token transfer.
+
 ```bash
 heimdall decode 0x407f778608b8cef83a7f40f60c3433c67620997f2f27b4193d8bbb46d6ebaf5b -vvv
 ```
 ![image](https://user-images.githubusercontent.com/64037729/193166323-11dfebdc-65eb-4a59-898f-3bfff1ffdc04.png)
+</details>
 
+<details>
+    <summary><b>Decoding a Seaport Transaction</b></summary>
 
-### Decoding a Seaport Transaction
 Seaport is an incredible complex protocol, yet heimdall-rs handles decoding many of its transactions beautifully:
 
 ```bash
@@ -38,14 +51,16 @@ heimdall decode 0xa6b45854e7d112ae902e1b1b3ec6dbc46bc625bbc88ce95d54dba62656ad64
 ```
 
 ![image](https://user-images.githubusercontent.com/64037729/193145773-1dc6e139-f463-40c4-88a7-9d2a6896b513.png)
-
+</details>
 
 ## CFG
 
-### Generating A Dot File
+<details>
+    <summary><b>Generating A Dot File</b></summary>
+
 The CFG Module generates the control-flow graph of a contract's bytecode using [graphviz](https://graphviz.org/)'s dot files. These files can be visualized by VSCode, or even converted to PNGs using external tools.
 
-```
+```bash
 heimdall cfg 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv
 ```
 
@@ -54,3 +69,19 @@ heimdall cfg 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv
 If you inspect the generated .dot file, you get the following:
 
 <img width="1250" alt="image" src="https://user-images.githubusercontent.com/64037729/216194200-29c62c43-bb7e-401b-9010-471e1a96cee1.png">
+</details>
+
+<details>
+    <summary><b>Generating an SVG File</b></summary>
+    
+You can also generate an SVG file using `--format svg`. This is useful if you want to view the CFG in a browser.
+
+
+```bash
+heimdall cfg 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv --format svg
+```
+
+<img width="1196" alt="image" src="https://user-images.githubusercontent.com/64037729/216195521-2c288e70-3526-4e28-8beb-3c979584b162.png">
+
+
+</details>
