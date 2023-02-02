@@ -83,8 +83,9 @@ heimdall cfg 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv --format svg
 
 <img width="1196" alt="image" src="https://user-images.githubusercontent.com/64037729/216195521-2c288e70-3526-4e28-8beb-3c979584b162.png">
 
+<br />
 <details>
-  <summary>Full SVG</summary>
+  <summary>Full Generated SVG</summary>
   <img src="https://user-images.githubusercontent.com/64037729/216196240-9b0f5110-862f-47cc-9b0a-2be1f86e82bd.svg">
 </details>
 
