@@ -95,7 +95,8 @@ $ heimdall cfg <TARGET> [OPTIONS]
 ```
 
 #### Options
-| Option             | Description                                                                 |
-| ------------------ | --------------------------------------------------------------------------- |
-| `TARGET`           | The target to decode, either a transaction hash or string of bytes          |
-| `-f`, `--format`   | An optional format to convert the output to. Must be supported by graphviz. |
+| Option                  | Description                                                                 |
+| ----------------------- | --------------------------------------------------------------------------- |
+| `TARGET`                | The target to decode, either a transaction hash or string of bytes          |
+| `-c`, `--color-edges`   | Color the edges of the graph based on the JUMPI condition.                  |
+| `-f`, `--format`        | An optional format to convert the output to. Must be supported by graphviz. |
