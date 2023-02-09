@@ -59,7 +59,7 @@ The same options apply to the library as methods:
 | Method                  | Description                                                           |
 | ----------------------- | --------------------------------------------------------------------- |
 | `.default(bool)`        | When prompted, always select the default value                        |
-| `.output(String)`       | The output directory for decompiled files                             |
+| `.output(String)`       | The output directory for generated  files                             |
 | `.rpc(String)`          | The RPC provider to use when connecting to an RPC node                |
 | `.verbosity(u8)`        | The higher the number, the more verbose the output.                   |
 | `.format(String)`       | The format to additionally generate to. (e.g. svg, png, pdf)          |
