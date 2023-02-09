@@ -4,6 +4,12 @@ Heimdall-rs uses `bifrost` to install, update, and manage Heimdall versions. Thi
 
 ## Installation
 
+Ensure that Rust & Cargo are installed:
+
+```bash
+curl https://sh.rustup.rs -sSf | sh
+```
+
 Heimdall's update and installation manager, `bifrost`, can be installed using the following command:
 
 ```bash
