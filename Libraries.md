@@ -41,3 +41,43 @@ DecompileBuilder::new(BYTECODE)
     .verbosity(5)
     .decompile();
 ```
+
+### CFG
+This module generates a control-flow graph for a given contract's bytecode.
+
+Usage:
+```rust
+use crate::heimdall::cfg::CFGBuilder;
+const BYTECODE: &'static str = "7312/* snip */04ad";
+
+CFGBuilder::new(BYTECODE).generate();
+```
+
+#### Options
+The same options apply to the library as methods:
+
+| Method                  | Description                                                           |
+| ----------------------- | --------------------------------------------------------------------- |
+| `.default(bool)`        | When prompted, always select the default value                        |
+| `.output(String)`       | The output directory for decompiled files                             |
+| `.rpc(String)`          | The RPC provider to use when connecting to an RPC node                |
+| `.verbosity(u8)`        | The higher the number, the more verbose the output.                   |
+| `.format(String)`       | The format to additionally generate to. (e.g. svg, png, pdf)          |
+| `.color_edges(bool)`    | Whether to color the edges of the graph based on the JUMPI condition. |
+
+#### Example:
+An example using all available options:
+
+```rust
+use crate::heimdall::cfg::CFGBuilder;
+
+const SOURCE: &'static str = "7312/* snip */04ad";
+CFGBuilder::new(SOURCE)
+    .default(false)
+    .output("my_contract_dir")
+    .rpc("https://127.0.0.1:8545")
+    .format("svg")
+    .verbosity(4)
+    .color_edges(true)
+    .generate();
+```
