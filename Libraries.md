@@ -81,3 +81,15 @@ CFGBuilder::new(SOURCE)
     .color_edges(true)
     .generate();
 ```
+
+### Decode
+This module decodes arbitrary calldata without the need for a contract's ABI.
+
+Usage:
+```rust
+use crate::heimdall::decode::decode_calldata;
+
+const CALLDATA: &'static str = "0xd57e/* snip */2867"
+
+let potential_matches: Option<Vec<ResolvedFunction>> = decode_calldata(CALLDATA.to_string());
+```
