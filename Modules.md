@@ -53,6 +53,10 @@ $ heimdall disassemble <TARGET> [OPTIONS]
 | -------- | --------------------------------------------------------------------------------- |
 | `TARGET` | The target to disassemble, either a file, bytecode, contract address, or ENS name |
 
+<br />
+---
+<br />
+
 ### Decode
 This module allows you to decode raw calldata into readable types, without the need for an ABI.
 
