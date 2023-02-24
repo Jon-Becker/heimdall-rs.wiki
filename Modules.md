@@ -55,9 +55,9 @@ $ heimdall disassemble <TARGET> [OPTIONS]
 
 
 
-<br />
+
 ---
-<br />
+
 
 
 
@@ -77,9 +77,9 @@ $ heimdall decode <TARGET> [OPTIONS]
 
 
 
-<br />
+
 ---
-<br />
+
 
 
 
@@ -101,9 +101,9 @@ $ heimdall decompile <TARGET> [OPTIONS]
 
 
 
-<br />
+
 ---
-<br />
+
 
 
 
