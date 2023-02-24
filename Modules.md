@@ -53,9 +53,13 @@ $ heimdall disassemble <TARGET> [OPTIONS]
 | -------- | --------------------------------------------------------------------------------- |
 | `TARGET` | The target to disassemble, either a file, bytecode, contract address, or ENS name |
 
+
+
 <br />
 ---
 <br />
+
+
 
 ### Decode
 This module allows you to decode raw calldata into readable types, without the need for an ABI.
@@ -70,6 +74,13 @@ $ heimdall decode <TARGET> [OPTIONS]
 | ----------------- | ------------------------------------------------------------------ |
 | `TARGET`          | The target to decode, either a transaction hash or string of bytes |
 | `-d`, `--default` | When prompted, always select the default value                     |
+
+
+
+<br />
+---
+<br />
+
 
 
 ### Decompile
@@ -90,6 +101,12 @@ $ heimdall decompile <TARGET> [OPTIONS]
 
 
 
+<br />
+---
+<br />
+
+
+
 ### CFG
 This module generates a visual control flow graph for EVM bytecode.
 
@@ -104,3 +121,5 @@ $ heimdall cfg <TARGET> [OPTIONS]
 | `TARGET`                | The target to decode, either a transaction hash or string of bytes          |
 | `-c`, `--color-edges`   | Color the edges of the graph based on the JUMPI condition.                  |
 | `-f`, `--format`        | An optional format to convert the output to. Must be supported by graphviz. |
+
+
