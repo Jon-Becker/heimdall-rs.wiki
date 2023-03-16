@@ -7,7 +7,7 @@ These options are shared by nearly all modules on heimdall-rs, and have the same
 | ------------------------------------- | ------------------------------------------------------ |
 | `-v`, `--verbose`                     | More verbose output per occurrence                     |
 | `-r <RPC_URL>`, `--rpc-url <RPC_URL>` | The RPC provider to use when connecting to an RPC node |
-| `-o <OUTPUT>`, `--output <OUTPUT>`    |
+| `-o <OUTPUT>`, `--output <OUTPUT>`    | The output directory to use when writing files to disk |
 | `-h`, `--help`                        | Show the help message                                  |
 
 ### Verbosity
