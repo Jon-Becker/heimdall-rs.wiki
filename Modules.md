@@ -123,3 +123,47 @@ $ heimdall cfg <TARGET> [OPTIONS]
 | `-f`, `--format`        | An optional format to convert the output to. Must be supported by graphviz. |
 
 
+
+
+---
+
+
+
+
+### Dump
+This module will dump all storage slots and values within an EVM smart contract. 
+
+Usage:
+```bash
+$ heimdall dump <TARGET> [OPTIONS]
+```
+
+#### Options
+| Option                                          | Description                                                        |
+| ----------------------------------------------- | ------------------------------------------------------------------ |
+| `TARGET`                                        | The target to find and dump the storage slots of                   |
+| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching interactions. You can obtain a free one (here)[https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs]      |
+| `--threads <THREAD_COUNT>`                      | The number of threads to use when fetching storage values         |
+| `--from-block <FROM_BLOCK>`                     | The block number to start dumping from |
+| `--to-block <TO_BLOCK>` | The block number to stop dumping at |
+| `--no-tui` | Whether to skip opening the TUI |
+
+#### TUI Commands & Controls  
+In this section we'll discuss how to use the commands and controls of the TUI, which is used to view and interact with the large amount of data in a more elegant fashion. 
+The commands and controls of the dump module TUI are as follows:
+
+Commands | Description
+--- | ---
+`:q, :quit` | exit the program
+`:h, :help` | display this help menu
+`:f, :find <VALUE>` | search for a storage slot by slot or value
+`:e, :export <FILENAME>` | export the current storage dump to a file, preserving decoded values
+`:s, :seek <DIRECTION> <AMOUNT>` | move the cursor up or down by a specified amount
+
+Controls | Description
+--- | ---
+`↑, Scroll Up` | move the cursor up one slot
+`↓, Scroll Down` | move the cursor down one slot
+`←, →` | change the decoding type of the selected slot
+`CTRL + ↑, CTRL + ↓` | move the cursor up or down by 10 slots
+`ESC` | clear the search filter
