@@ -142,7 +142,7 @@ $ heimdall dump <TARGET> [OPTIONS]
 | Option                                          | Description                                                        |
 | ----------------------------------------------- | ------------------------------------------------------------------ |
 | `TARGET`                                        | The target to find and dump the storage slots of                   |
-| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching interactions. You can obtain a free one (here)[https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs]      |
+| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching interactions. You can obtain a free one <a href="https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs">here</a>     |
 | `--threads <THREAD_COUNT>`                      | The number of threads to use when fetching storage values         |
 | `--from-block <FROM_BLOCK>`                     | The block number to start dumping from |
 | `--to-block <TO_BLOCK>` | The block number to stop dumping at |
