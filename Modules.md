@@ -147,6 +147,7 @@ $ heimdall dump <TARGET> [OPTIONS]
 | `--from-block <FROM_BLOCK>`                     | The block number to start dumping from |
 | `--to-block <TO_BLOCK>` | The block number to stop dumping at |
 | `--no-tui` | Whether to skip opening the TUI |
+| `--chain <CHAIN>` | The chain of the target. Default to `ethereum`. One of ethereum, canto, polygon, arbitrum, or goerli |\
 
 #### TUI Commands & Controls  
 In this section we'll discuss how to use the commands and controls of the TUI, which is used to view and interact with the large amount of data in a more elegant fashion. 
