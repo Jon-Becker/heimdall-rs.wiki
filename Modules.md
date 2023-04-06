@@ -101,7 +101,7 @@ $ heimdall decompile <TARGET> [OPTIONS]
 | `-d`, `--default`  | When prompted, always select the default value                     |
 | `--skip-resolving` | Whether to skip resolving function selectors                       |
 | `--include-sol`    | Whether to include decompiled solidity code in the output          |
-
+| `--include-yul`    | Whether to include decompiled yul code in the output               |
 
 
 
