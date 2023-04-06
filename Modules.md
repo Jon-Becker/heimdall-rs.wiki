@@ -74,7 +74,7 @@ $ heimdall decode <TARGET> [OPTIONS]
 | ----------------- | ------------------------------------------------------------------ |
 | `TARGET`          | The target to decode, either a transaction hash or string of bytes |
 | `-d`, `--default` | When prompted, always select the default value                     |
-| `-o, --openai-api-key <OPENAI_API_KEY>` | Your OpenAI API key, used for explaining calldata |
+| `-o <OPENAI_API_KEY>`, `--openai-api-key <OPENAI_API_KEY>` | Your OpenAI API key, used for explaining calldata |
 | `--explain` | Whether to explain the decoded calldata using OpenAI's GPT |
 
 
