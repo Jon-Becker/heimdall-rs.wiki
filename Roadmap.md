@@ -1,0 +1,12 @@
+This page contains the future roadmap and vision I have for heimdall-rs.
+
+## Modules
+- [ ] Advanced mempool monitoring, allowing for cURL triggers.
+
+
+## Improvements
+- [ ] Allow for recursive/multicall decoding. ([#88](https://github.com/Jon-Becker/heimdall-rs/issues/88))
+- [ ] Include storage declaration in decompiled output with `--include-sol` ([#85](https://github.com/Jon-Becker/heimdall-rs/issues/85))
+- [ ] Clean up commonly used code and move to `heimdall-common`
+- [ ] Support for vyper dispatcher in `decompile` and `cfg` modules
+- [ ] AI powered code cleanup / commenting for `decompile` module
