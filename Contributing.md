@@ -14,8 +14,8 @@ You can report violations of this code of conduct by emailing [jonathan@jbecker.
   - Issues are a great way for anyone to contribute to the project. If you find a bug or have a feature request, please file an issue using one of the templates found [here](https://github.com/Jon-Becker/heimdall-rs/issues/new/choose).
   - Users can also contribute to the project by helping resolving issues, either through PRs or by commenting on issues.
 
-#### Stale Issues
-Issues that have been open with no activity for more than a month will be closed. Issues that are being worked on or are planned are exempt. Please make sure to keep your issue active until it is resolved or closed.
+  #### Stale Issues
+    Issues that have been open with no activity for more than a month will be closed. Issues that are being worked on or are planned are exempt. Please make sure to keep your issue active until it is resolved or closed.
 
 - ### Pull Requests
   - Another way to contribute to the project is by creating a pull request. This is a way for you to make changes to the codebase, and request that the changes be merged into the main branch.
