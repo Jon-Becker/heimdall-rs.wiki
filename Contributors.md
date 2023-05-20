@@ -5,7 +5,10 @@ If you want to become a contributor, check out the [contributing guidelines](./c
 | Name            | Contact                                                                             |
 | --------------- | ----------------------------------------------------------------------------------- |
 | Jonathan Becker | [@BeckerrJon](https://twitter.com/@BeckerrJon), jonathan@jbecker.dev, jbecker.eth   |
-| Danyal Prout    |                                                                                     |
-| perama.eth      | [@perama-v](https://github.com/perama-v) [@eth_worm](https://twitter.com/@eth_worm) |
+| Danyal Prout    | [@danyalprout](https://github.com/danyalprout)                                      |
+| Davide Aimar    | [@davideaimar](https://github.com/davideaimar)                                      |
 | Matthias Seitz  | [@mattsse](https://github.com/mattsse)                                              |
+| perama.eth      | [@perama-v](https://github.com/perama-v) [@eth_worm](https://twitter.com/@eth_worm) |
 | lidar           | [@lidarbtc](https://github.com/libarbtc)                                            |
+| qd-qd           | [@qd-qd](https://github.com/qd-qd)                                                  |
+| nodauf          | [@nodauf](https://github.com/nodauf)                                                |
