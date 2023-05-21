@@ -23,6 +23,10 @@ This wiki is your guide on using, contributing to, or reporting issues with heim
 
   This section contains examples for heimdall-rs modules.
 
+### [Roadmap](./roadmap)
+
+  This section contains my future vision for heimdall-rs, including new modules and improvements. Feel free to tackle any of these and contribute!
+
 ### [Troubleshooting](./troubleshooting)
 
   This section tries to help you troubleshoot common issues with heimdall-rs.
