@@ -9,6 +9,7 @@ This page contains the future roadmap and vision I have for heimdall-rs.
 - [ ] Clean up commonly used code and move to `heimdall-common`
 - [ ] Support for vyper dispatcher in `decompile` and `cfg` modules
 - [ ] AI powered code cleanup / commenting for `decompile` module
+- [ ] Recursive / multicall calldata decoding
 
 
 ## Completed
