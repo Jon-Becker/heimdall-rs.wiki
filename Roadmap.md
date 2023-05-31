@@ -1,7 +1,8 @@
 This page contains the future roadmap and vision I have for heimdall-rs.
 
 ## Planned Modules
-- [ ] Advanced mempool monitoring, allowing for cURL triggers.
+- [ ] `monitor` module enabling advanced mempool monitoring, allowing for cURL triggers.
+- [ ] `snapshot` module to view function information from bytecode, such as access control, storage usage, event emissions, gas metrics, etc.
 
 
 ## Planned Improvements
