@@ -1,3 +1,5 @@
+![image](https://github.com/Jon-Becker/heimdall-rs/assets/64037729/4f236ff0-7417-4e8d-8a09-6cb6da9325da)
+
 This page contains the future roadmap and vision I have for heimdall-rs.
 
 ## Planned Modules
