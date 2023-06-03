@@ -16,3 +16,5 @@ This page contains the future roadmap and vision I have for heimdall-rs.
 
 ## Completed
 - [x] Include storage declaration in decompiled output with `--include-sol` ([#85](https://github.com/Jon-Becker/heimdall-rs/issues/85))
+
+
