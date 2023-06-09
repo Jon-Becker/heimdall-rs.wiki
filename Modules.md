@@ -6,12 +6,13 @@ These options are shared by nearly all modules on heimdall-rs, and have the same
 | Option                                | Description                                            |
 | ------------------------------------- | ------------------------------------------------------ |
 | `-v`, `--verbose`                     | More verbose output per occurrence                     |
+| `-1`, `--quier`                       | Silence output                                         |
 | `-r <RPC_URL>`, `--rpc-url <RPC_URL>` | The RPC provider to use when connecting to an RPC node |
 | `-o <OUTPUT>`, `--output <OUTPUT>`    | The output directory to use when writing files to disk |
 | `-h`, `--help`                        | Show the help message                                  |
 
 ### Verbosity
-The `-v` option can be used to increase the verbosity of heimdall-rs. This can be useful for debugging issues with heimdall-rs. The `-v` option can be used multiple times to increase the verbosity of heimdall-rs.
+The `-v` option can be used to increase the verbosity of heimdall-rs. This can be useful for debugging issues with heimdall-rs. The `-v` option can be used multiple times to increase the verbosity of heimdall-rs. Output can be silenced with the `-q` flag.
 
 | Option   | Level |
 | -------- | ----- |
