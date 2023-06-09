@@ -10,6 +10,9 @@ This page contains the roadmap and vision I have for the future of heimdall-rs.
 - [ ] Allow for recursive/multicall decoding. ([#88](https://github.com/Jon-Becker/heimdall-rs/issues/88))
 - [ ] Support for vyper dispatcher in `decompile` and `cfg` modules
 - [ ] AI powered code cleanup / commenting for `decompile` module
+- [ ] Improved postprocessing, ideally more *human* written code
+- [ ] Ability to decode raw traces.
+- [ ] Ability to specify the abi to use when decompiling ([#98](https://github.com/Jon-Becker/heimdall-rs/issues/98))
 
 ## Completed
 - [x] Include storage declaration in decompiled output with `--include-sol` ([#85](https://github.com/Jon-Becker/heimdall-rs/issues/85))
