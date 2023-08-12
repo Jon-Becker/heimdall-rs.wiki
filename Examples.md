@@ -90,3 +90,23 @@ heimdall cfg 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv --format svg
 </details>
 
 </details>
+
+## Dump
+
+<details>
+    <summary><b>Dumping the WETH contract</b></summary>
+
+This dump module will fetch all storage slots and values within an EVM smart contract. You can also specify a range of blocks to fetch storage for, which helps narrow down your scope for frequently-used contracts.
+
+
+```bash
+heimdall dump 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 -vvv --threads 20 --from-block 15000000 --to-block 15000100
+```
+
+This will open a TUI that looks something like:
+
+<img width="1440" alt="image" src="https://github.com/Jon-Becker/heimdall-rs/assets/64037729/f8549cbe-3c9e-401c-ac91-1b1b3ea03b7a">
+
+You can type `:q` to quit the TUI or `:h` for the help menu. 
+
+</details>
