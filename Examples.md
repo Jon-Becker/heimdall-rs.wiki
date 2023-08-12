@@ -27,9 +27,6 @@ heimdall decompile 0x1bf797219482a29013d804ad96d1c6f84fba4c45 -vvv -d --include-
 
 ## Decode
 
-### Decoding a Seaport Transaction
-
-
 <details>
     <summary><b>Decoding a Token Transfer</b></summary>
 
