@@ -205,6 +205,7 @@ The commands and controls of the snapshot module TUI are as follows:
 Commands | Description
 --- | ---
 `:q, :quit` | exit the program
+`:h, :help` | view the help menu
 
 Controls | Description
 --- | ---
