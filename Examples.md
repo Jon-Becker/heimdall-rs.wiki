@@ -111,3 +111,26 @@ This command will also generate a CSV of the contract's storage:
 <img width="841" alt="image" src="https://github.com/Jon-Becker/heimdall-rs/assets/64037729/7af5a353-e652-4653-8927-b4afb95b99a1">
 
 </details>
+
+## Snapshot
+
+<details>
+    <summary><b>Snapshotting the WETH contract</b></summary>
+
+This module allows users to quickly generate an overview of a contract's bytecode, without the need for the contract's source code.
+
+```bash
+heimdall snapshot 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 -d -vvv
+```
+
+This will open a TUI that looks something like:
+
+<img width="960" alt="heimdall-0 5 0-1" src="https://github.com/Jon-Becker/heimdall-rs/assets/64037729/fd31174b-80ef-4af9-bef8-92cf9d026bc0">
+
+You can type `:q` to quit the TUI.
+
+This command will also generate a CSV of the contract's snapshot for ease-of-use:
+
+<img width="960" alt="heimdall-0 5 0-2" src="https://github.com/Jon-Becker/heimdall-rs/assets/64037729/d2384dfe-42d9-4be8-a274-6875224101de">
+
+</details>
