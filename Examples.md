@@ -109,4 +109,8 @@ This will open a TUI that looks something like:
 
 You can type `:q` to quit the TUI or `:h` for the help menu. 
 
+This command will also generate a CSV of the contract's storage:
+
+<img width="841" alt="image" src="https://github.com/Jon-Becker/heimdall-rs/assets/64037729/7af5a353-e652-4653-8927-b4afb95b99a1">
+
 </details>
