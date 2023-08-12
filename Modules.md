@@ -53,6 +53,7 @@ $ heimdall disassemble <TARGET> [OPTIONS]
 | Option   | Description                                                                       |
 | -------- | --------------------------------------------------------------------------------- |
 | `TARGET` | The target to disassemble, either a file, bytecode, contract address, or ENS name |
+| `-d`, `--decimal-counter`  | Whether to use base-10 for the program counter    |
 
 
 
@@ -171,4 +172,43 @@ Controls | Description
 `↓, Scroll Down` | move the cursor down one slot
 `←, →` | change the decoding type of the selected slot
 `CTRL + ↑, CTRL + ↓` | move the cursor up or down by 10 slots
+`ESC` | clear the search filter
+
+
+
+
+---
+
+
+
+
+### Snapshot
+This module allows users to quickly generate an overview of a contract's bytecode, without the need for the contract's source code.
+
+Usage:
+```bash
+$ heimdall snapshot <TARGET> [OPTIONS]
+```
+
+#### Options
+| Option                                          | Description                                                        |
+| ----------------------------------------------- | ------------------------------------------------------------------ |
+| `TARGET`                                        | The target to find and dump the storage slots of                   |
+| `--no-tui` | Whether to skip opening the TUI |
+| `-d`, `--default`  | When prompted, always select the default value                     |
+| `--skip-resolving` | Whether to skip resolving function selectors                       |
+
+#### TUI Commands & Controls  
+In this section we'll discuss how to use the commands and controls of the TUI, which is used to view and interact with the large amount of data in a more elegant fashion. 
+The commands and controls of the dump module TUI are as follows:
+
+Commands | Description
+--- | ---
+`:q, :quit` | exit the program
+
+Controls | Description
+--- | ---
+`↑, Scroll Up` | move the cursor up
+`↓, Scroll Down` | move the cursor down
+`←, →` | switch scrolling context between selector list and snapshot information
 `ESC` | clear the search filter
