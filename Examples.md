@@ -129,7 +129,7 @@ This will open a TUI that looks something like:
 
 You can type `:q` to quit the TUI.
 
-This command will also generate a CSV of the contract's snapshot for ease-of-use:
+This command will also generate a CSV of the contract's snapshot for usability:
 
 <img width="960" alt="heimdall-0 5 0-2" src="https://github.com/Jon-Becker/heimdall-rs/assets/64037729/d2384dfe-42d9-4be8-a274-6875224101de">
 
