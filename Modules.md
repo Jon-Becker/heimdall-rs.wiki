@@ -200,7 +200,7 @@ $ heimdall snapshot <TARGET> [OPTIONS]
 
 #### TUI Commands & Controls  
 In this section we'll discuss how to use the commands and controls of the TUI, which is used to view and interact with the large amount of data in a more elegant fashion. 
-The commands and controls of the dump module TUI are as follows:
+The commands and controls of the snapshot module TUI are as follows:
 
 Commands | Description
 --- | ---
