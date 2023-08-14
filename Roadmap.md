@@ -4,7 +4,6 @@ This page contains the roadmap and vision I have for the future of heimdall-rs.
 
 ## Planned Modules
 - [ ] `monitor` module enabling advanced mempool monitoring, allowing for cURL triggers.
-- [ ] `snapshot` module to infer function information from bytecode, such as access control, storage usage, event emissions, gas metrics, etc.
 
 ## Planned Improvements
 - [ ] Allow for recursive/multicall decoding. ([#88](https://github.com/Jon-Becker/heimdall-rs/issues/88))
@@ -15,6 +14,7 @@ This page contains the roadmap and vision I have for the future of heimdall-rs.
 - [ ] Ability to specify the abi to use when decompiling ([#98](https://github.com/Jon-Becker/heimdall-rs/issues/98))
 
 ## Completed
+- [x] `snapshot` module to infer function information from bytecode, such as access control, storage usage, event emissions, gas metrics, etc.
 - [x] Include storage declaration in decompiled output with `--include-sol` ([#85](https://github.com/Jon-Becker/heimdall-rs/issues/85))
 - [x] Clean up commonly used code and move to `heimdall-common`
 
