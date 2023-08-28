@@ -13,3 +13,4 @@ If you want to become a contributor, check out the [contributing guidelines](./c
 | qd-qd            | [@qd-qd](https://github.com/qd-qd)                                                         |
 | nodauf           | [@nodauf](https://github.com/nodauf)                                                       |
 | Caleb Ditchfield | [@kryptoklob](https://github.com/kryptoklob) [@kryptoklob](https://twitter.com/kryptoklob) |
+| Juno             | [@junomonster](https://github.com/junomonster) [@junorouse](https://twitter.com/junorouse) |
