@@ -78,6 +78,7 @@ $ heimdall decode <TARGET> [OPTIONS]
 | `-d`, `--default` | When prompted, always select the default value                     |
 | `-o <OPENAI_API_KEY>`, `--openai-api-key <OPENAI_API_KEY>` | Your OpenAI API key, used for explaining calldata |
 | `--explain` | Whether to explain the decoded calldata using OpenAI's GPT |
+| `-t`, `--truncate-calldata` |  Whether to truncate nonstandard sized calldata. May help when decoding nonstandard calldata |
 
 
 
