@@ -16,3 +16,4 @@ If you want to become a contributor, check out the [contributing guidelines](./c
 | Juno             | [@junomonster](https://github.com/junomonster) [@junorouse](https://twitter.com/junorouse)       |
 | Ian Guimarães    | [@iankressin](https://github.com/iankressin) [@iankguimaraes](https://twitter.com/iankguimaraes) |
 | solidoracle      | [@solidoracle](https://github.com/solidoracle) [@solidoracle](https://twitter.com/solidoracle)   |
+| PraneshASP       | [@PraneshASP](https://github.com/PraneshASP) [@0xasp_](https://twitter.com/0xasp_)               |
