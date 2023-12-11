@@ -239,4 +239,4 @@ $ heimdall inspect <TARGET> [OPTIONS]
 | ----------------- | ------------------------------------------------------------------ |
 | `TARGET`          | The transaction hash to inspect                                    |
 | `-d`, `--default` | When prompted, always select the default value                     |
-| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching interactions. You can obtain a free one <a href="https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs">here</a>     |
+| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching contract labels (OPTIONAL). You can obtain a free one <a href="https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs">here</a>     |
