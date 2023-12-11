@@ -3,12 +3,14 @@ This page outlines the general documentation for all modules in the heimdall-rs 
 ## Shared Options
 These options are shared by nearly all modules on heimdall-rs, and have the same functionality across all modules.
 
-| Option                                | Description                                            |
-| ------------------------------------- | ------------------------------------------------------ |
-| `-v`, `--verbose`                     | More verbose output per occurrence                     |
-| `-q`, `--quiet`                       | Silence output                                         |
-| `-r <RPC_URL>`, `--rpc-url <RPC_URL>` | The RPC provider to use when connecting to an RPC node |
-| `-h`, `--help`                        | Show the help message                                  |
+| Option                                | Description                                                                         |
+| ------------------------------------- | ----------------------------------------------------------------------------------- |
+| `-v`, `--verbose`                     | More verbose output per occurrence                                                  |
+| `-q`, `--quiet`                       | Silence output                                                                      |
+| `-r <RPC_URL>`, `--rpc-url <RPC_URL>` | The RPC provider to use when connecting to an RPC node                              |
+| `-h`, `--help`                        | Show the help message                                                               |
+| `-o`, `--output`                      | Set the output directory for generated files, or `print` to display in the terminal |
+| `-n`, `--name`                        | Customize the name of generated files                                               |
 
 ### Verbosity
 The `-v` option can be used to increase the verbosity of heimdall-rs. This can be useful for debugging issues with heimdall-rs. The `-v` option can be used multiple times to increase the verbosity of heimdall-rs. Output can be silenced with the `-q` flag.
@@ -213,3 +215,28 @@ Controls | Description
 `↓, Scroll Down` | move the cursor down
 `←, →` | switch scrolling context between selector list and snapshot information
 `ESC` | clear the search filter
+
+
+
+
+
+
+---
+
+
+
+
+### Inspect
+Detailed inspection of Ethereum transactions, including calldata & trace decoding, log visualization, and more
+
+Usage:
+```bash
+$ heimdall inspect <TARGET> [OPTIONS]
+```
+
+#### Options
+| Option            | Description                                                        |
+| ----------------- | ------------------------------------------------------------------ |
+| `TARGET`          | The transaction hash to inspect                                    |
+| `-d`, `--default` | When prompted, always select the default value                     |
+| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching interactions. You can obtain a free one <a href="https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs">here</a>     |
