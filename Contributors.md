@@ -17,3 +17,4 @@ If you want to become a contributor, check out the [contributing guidelines](./c
 | Ian Guimarães    | [@iankressin](https://github.com/iankressin) [@iankguimaraes](https://twitter.com/iankguimaraes) |
 | solidoracle      | [@solidoracle](https://github.com/solidoracle) [@solidoracle](https://twitter.com/solidoracle)   |
 | PraneshASP       | [@PraneshASP](https://github.com/PraneshASP) [@0xasp_](https://twitter.com/0xasp_)               |
+| Jack McPherson   | [@jmcph4](https://github.com/jmcph4) [@j_mcph](https://twitter.com/j_mcph)                       |
