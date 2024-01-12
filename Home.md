@@ -1,6 +1,6 @@
 ![Heimdall-RS](https://raw.githubusercontent.com/Jon-Becker/heimdall-rs/main/preview.png)
 
-Heimdall is an advanced EVM toolkit which aims to make dealing with smart contracts on EVM based chains easier.
+Heimdall is an advanced EVM smart contract toolkit specializing in bytecode analysis, extracting information from unverified contracts, and more. Heimdall is written in Rust and is designed to be fast, modular, and more accurate than other existing tools.
 
 This wiki is your guide on using, contributing to, or reporting issues with heimdall-rs.
 
