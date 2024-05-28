@@ -15,10 +15,6 @@ This wiki is your guide on using, contributing to, or reporting issues with heim
 
   This section contains documentation for specific heimdall-rs modules, such as `decode` and `disassemble`.
 
-### [Examples](https://github.com/Jon-Becker/heimdall-rs/tree/main/examples)
-
-  This section contains examples for heimdall-rs modules.
-
 ### [Roadmap](./roadmap)
 
   This section contains my future vision for heimdall-rs, including new modules and improvements. Feel free to tackle any of these and contribute!
