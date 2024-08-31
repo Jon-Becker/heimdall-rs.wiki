@@ -151,32 +151,12 @@ $ heimdall dump <TARGET> [OPTIONS]
 | Option                                          | Description                                                        |
 | ----------------------------------------------- | ------------------------------------------------------------------ |
 | `TARGET`                                        | The target to find and dump the storage slots of                   |
-| `-t <API_KEY>`, `--transpose-api-key <API_KEY>` | Your Transpose.io API Key, required for fetching interactions. You can obtain a free one <a href="https://app.transpose.io/?utm_medium=organic&utm_source=heimdall-rs">here</a>     |
 | `--threads <THREAD_COUNT>`                      | The number of threads to use when fetching storage values         |
 | `--from-block <FROM_BLOCK>`                     | The block number to start dumping from |
 | `--to-block <TO_BLOCK>` | The block number to stop dumping at |
-| `--no-tui` | Whether to skip opening the TUI |
 | `--chain <CHAIN>` | The chain of the target. Default to `ethereum`. One of ethereum, canto, polygon, arbitrum, or goerli |\
 
-#### TUI Commands & Controls  
-In this section we'll discuss how to use the commands and controls of the TUI, which is used to view and interact with the large amount of data in a more elegant fashion. 
-The commands and controls of the dump module TUI are as follows:
 
-Commands | Description
---- | ---
-`:q, :quit` | exit the program
-`:h, :help` | display this help menu
-`:f, :find <VALUE>` | search for a storage slot by slot or value
-`:e, :export <FILENAME>` | export the current storage dump to a file, preserving decoded values
-`:s, :seek <DIRECTION> <AMOUNT>` | move the cursor up or down by a specified amount
-
-Controls | Description
---- | ---
-`↑, Scroll Up` | move the cursor up one slot
-`↓, Scroll Down` | move the cursor down one slot
-`←, →` | change the decoding type of the selected slot
-`CTRL + ↑, CTRL + ↓` | move the cursor up or down by 10 slots
-`ESC` | clear the search filter
 
 
 
