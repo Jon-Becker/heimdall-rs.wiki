@@ -154,7 +154,6 @@ $ heimdall dump <TARGET> [OPTIONS]
 | `--threads <THREAD_COUNT>`                      | The number of threads to use when fetching storage values         |
 | `--from-block <FROM_BLOCK>`                     | The block number to start dumping from |
 | `--to-block <TO_BLOCK>` | The block number to stop dumping at |
-| `--chain <CHAIN>` | The chain of the target. Default to `ethereum`. One of ethereum, canto, polygon, arbitrum, or goerli |\
 
 
 
